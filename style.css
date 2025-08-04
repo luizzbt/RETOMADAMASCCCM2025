@@ -1,0 +1,19 @@
+body{
+background-color: aquamarine;
+font-size: 25px;
+}
+
+h1{
+    font-size: 40px;
+    color: black;
+}
+
+p{
+    font-size: 20px;
+}
+
+header{
+    font-size: 35px;
+    color: aqua;
+    border-bottom: solid 2px red;
+}
